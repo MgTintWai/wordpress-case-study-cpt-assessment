@@ -1,0 +1,133 @@
+/*
+Theme Name: My Custom Theme
+Theme URI: http://localhost/wordpress
+Author: Tint Wai
+Author URI: http://localhost
+Description: Custom WordPress theme for Case Study assignment
+Version: 1.0
+*/
+
+/* Global */
+html,
+body {
+    height: auto;
+    overflow-x: hidden;
+}
+
+/* Header */
+header {
+    background: #222;
+    color: #fff;
+    padding: 15px;
+}
+
+/* Content */
+main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+}
+
+.container.py-4.py-lg-5 {
+    width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
+    flex-shrink: 0;
+}
+
+/* Featured Case Studies */
+.featured-case-studies {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.case-study-item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    background: #fff;
+}
+
+.case-study-item h3 {
+    margin-top: 0;
+}
+
+/* Footer */
+footer {
+    background: #f4f4f4;
+    padding: 10px;
+    text-align: center;
+}
+
+.case-study-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.case-study-item img {
+    max-width: 100%;
+    display: block;
+}
+
+.case-study-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.case-study-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.case-study-card img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.case-study-card h2 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.case-study-card .btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #0073aa;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.content-with-sidebar {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+}
+
+.sidebar {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: #0073aa;
+    font-weight: 600;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
